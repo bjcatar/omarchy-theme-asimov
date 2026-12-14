@@ -46,6 +46,8 @@ omarchy theme install https://github.com/bjcatar/omarchy-theme-asimov
 
 This installs it as the theme `theme-asimov`. Use `omarchy theme bg next` to step through the backgrounds, or the [switcher](switcher/README.md) for fixed, random and story-order modes with a morning timer.
 
+To update later, run `~/.config/omarchy/themes/theme-asimov/scripts/update.sh`. It pulls the theme and refreshes the copy Omarchy's background picker reads (`omarchy theme update` alone leaves that copy stale). It needs no sudo.
+
 ## Caption
 
 An optional Omarchy shell plugin that shows the passage name in a bottom corner of the desktop, dim and click-through, for example "Speedy Circling the Selenium Pool · I, Robot". It sits on the Bottom layer, above the wallpaper and below windows, so it only shows when the desktop is visible. Nothing is drawn into the images. It follows the live background, so it works with the switcher, `omarchy theme bg next` and the picker.
