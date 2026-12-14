@@ -2,10 +2,10 @@
 
 Picks the desktop background from the theme's passages and shows which passage is on screen. Written against Omarchy 4.6.1: it only calls `omarchy-theme-bg-set` (`omarchy theme bg set`), `jq` and `notify-send`.
 
-Needs the theme installed first (`omarchy theme install https://github.com/bjcatar/omarchy-theme-asimov`, which installs as `theme-asimov`). The script reads `manifest.json` and `backgrounds/` from the theme folder it sits in.
+Needs the theme installed first (`omarchy theme install https://github.com/bjcatar/omarchy-theme-asimov`, which installs as `theme-asimov`). The script reads `manifest.json` and `backgrounds/` from the installed theme, `~/.config/omarchy/themes/theme-asimov`, so `omarchy theme update` alone brings new passages. If that folder is missing it uses the folder it sits in. `ASIMOV_THEME_DIR` overrides both.
 
 ```sh
-S=~/.config/omarchy/themes/theme-asimov/switcher
+S=~/.config/omarchy/themes/theme-asimov/switcher   # or ~/Projects/personal/omarchy-theme-asimov/switcher
 $S/asimov-bg status                # mode, current passage
 $S/asimov-bg list                  # every passage with a file on disk
 

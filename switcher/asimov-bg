@@ -13,7 +13,10 @@
 set -euo pipefail
 
 SELF=$(readlink -f "${BASH_SOURCE[0]}")
-THEME_DIR=${ASIMOV_THEME_DIR:-$(dirname "$(dirname "$SELF")")}
+# The installed copy of the theme is what "omarchy theme update" refreshes, so prefer it over the
+# working clone this script may be run from. Override with ASIMOV_THEME_DIR.
+INSTALLED="$HOME/.config/omarchy/themes/theme-asimov"
+if [[ -z ${ASIMOV_THEME_DIR:-} && -f $INSTALLED/manifest.json ]]; then THEME_DIR=$INSTALLED; else THEME_DIR=${ASIMOV_THEME_DIR:-$(dirname "$(dirname "$SELF")")}; fi
 BG_DIR=${ASIMOV_BG_DIR:-$THEME_DIR/backgrounds}
 MANIFEST=${ASIMOV_MANIFEST:-$THEME_DIR/manifest.json}
 STATE_DIR=${ASIMOV_STATE_DIR:-${XDG_STATE_HOME:-$HOME/.local/state}/omarchy-asimov}

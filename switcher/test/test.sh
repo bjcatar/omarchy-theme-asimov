@@ -58,6 +58,12 @@ check "story skips passages with no file" 0004-d.webp "$(last)"
 check "list shows 3 passages" 3 "$("$BIN" list | wc -l)"
 check "status shows mode" "mode: story" "$("$BIN" status | head -n1)"
 
+# the installed theme wins over the clone the script lives in
+mkdir -p "$T/home/.config/omarchy/themes/theme-asimov/backgrounds"
+sed 's/Passage A/Installed A/' "$T/manifest.json" >"$T/home/.config/omarchy/themes/theme-asimov/manifest.json"
+cp "$T/bg/"*.webp "$T/home/.config/omarchy/themes/theme-asimov/backgrounds/"
+check "prefers the installed theme" "0001  Installed A  (Book One, Ch 1)" "$(env -u ASIMOV_BG_DIR -u ASIMOV_MANIFEST HOME="$T/home" "$BIN" list | head -n1)"
+
 # timer installer: dry run output and install/uninstall against a stub systemctl, in a temp config dir
 printf '#!/bin/sh\necho "$*" >>"%s/systemctl.log"\n' "$T" >"$T/bin/systemctl"; chmod +x "$T/bin/systemctl"
 export XDG_CONFIG_HOME=$T/cfg ASIMOV_SYSTEMCTL=$T/bin/systemctl
