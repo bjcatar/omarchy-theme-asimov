@@ -83,19 +83,22 @@ check "uninstall removes units" 0 "$(find "$T/cfg" -name 'omarchy-asimov-bg.*' |
 printf '#!/bin/sh
 echo "$*" >>"%s/omarchy.log"
 ' "$T" >"$T/bin/omarchy"; chmod +x "$T/bin/omarchy"
+printf '#!/bin/sh
+echo "shell $*" >>"%s/omarchy.log"
+' "$T" >"$T/bin/omarchy-shell"; chmod +x "$T/bin/omarchy-shell"
 printf '%s
 ' '-- my bindings' >"$T/bindings.lua"
-export ASIMOV_OMARCHY=$T/bin/omarchy ASIMOV_PLUGINS_DIR=$T/plugins ASIMOV_BINDINGS=$T/bindings.lua ASIMOV_STATE_DIR=$T/cstate ASIMOV_THEME_DIR=$HERE/../..
+export ASIMOV_OMARCHY_SHELL=$T/bin/omarchy-shell ASIMOV_OMARCHY=$T/bin/omarchy ASIMOV_PLUGINS_DIR=$T/plugins ASIMOV_BINDINGS=$T/bindings.lua ASIMOV_STATE_DIR=$T/cstate ASIMOV_THEME_DIR=$HERE/../..
 CAP=$HERE/../../caption/install.sh
 "$CAP" --keybind >/dev/null
 check "caption install links the plugin" "$(readlink -f "$HERE/../../caption")" "$(readlink -f "$T/plugins/asimov.caption")"
-check "caption install validates, then enables" "plugin validate|plugin enable asimov.caption" "$(sed 's#^plugin validate .*#plugin validate#' "$T/omarchy.log" | paste -sd'|')"
-check "caption changes are logged" 3 "$(wc -l <"$T/cstate/install-changes.log")"
+check "caption install validates, then enables" "plugin validate|shell shell rescanPlugins|plugin enable asimov.caption" "$(sed 's#^plugin validate .*#plugin validate#' "$T/omarchy.log" | paste -sd'|')"
+check "caption changes are logged" 4 "$(wc -l <"$T/cstate/install-changes.log")"
 check "caption keybind added once" 1 "$("$CAP" --keybind >/dev/null; grep -c 'SUPER + ALT + I' "$T/bindings.lua")"
 "$CAP" --uninstall >/dev/null
 check "caption uninstall removes link and keybind" "0 0" "$(find "$T/plugins" -name asimov.caption | wc -l) $(grep -c asimov-caption "$T/bindings.lua")"
 check "caption uninstall keeps other bindings" "-- my bindings" "$(head -n1 "$T/bindings.lua")"
-unset ASIMOV_OMARCHY ASIMOV_PLUGINS_DIR ASIMOV_BINDINGS ASIMOV_STATE_DIR ASIMOV_THEME_DIR
+unset ASIMOV_OMARCHY_SHELL ASIMOV_OMARCHY ASIMOV_PLUGINS_DIR ASIMOV_BINDINGS ASIMOV_STATE_DIR ASIMOV_THEME_DIR
 # update.sh: refresh the picker copy only when theme-asimov is the current theme
 mkdir -p "$T/omstate/current/theme/backgrounds" "$T/upd/backgrounds"
 printf theme-asimov >"$T/omstate/current/theme.name"
