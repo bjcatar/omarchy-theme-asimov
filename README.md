@@ -16,6 +16,26 @@ A dark Omarchy theme with original 4K backgrounds that follow the story order of
 | 0004 | Dave and His Six Subrobots | I, Robot | Catch That Rabbit |
 | 0005 | Herbie Among the Lab Benches | I, Robot | Liar! |
 
+## Batch 2
+
+| # | Passage | Book | Chapter |
+|---|---|---|---|
+| 0019 | The Express Strips of New York | The Caves of Steel | ch. ~3 |
+| 0042 | The Zeroth Decision | Robots and Empire | ch. ~17 |
+| 0057 | Streeling at Night | Prelude to Foundation | ch. ~3 |
+| 0060 | The Heights of Wye | Prelude to Foundation | ch. ~14 |
+| 0061 | The Imperial Gardens at Dusk | Prelude to Foundation | ch. ~18 |
+| 0066 | Gaal Dornick Lands on Trantor | Foundation | Part I: The Psychohistorians |
+| 0068 | The Encyclopedists' Hall on Terminus | Foundation | Part II: The Encyclopedists |
+| 0069 | The Vault of Hari Seldon | Foundation | Part II: The Encyclopedists |
+| 0074 | Mallow's Trading Ship Over Korell | Foundation | Part IV: The Traders |
+| 0077 | Bel Riose on the Imperial Bridge | Foundation and Empire | Part I: The General |
+| 0081 | Kalgan's Cold Palace | Foundation and Empire | Part II: The Mule |
+| 0089 | The Radiant of the Second Foundation | Second Foundation | Part II: Search by the Foundation |
+| 0093 | The Far Star Leaves Terminus | Foundation's Edge | ch. ~10 |
+| 0094 | The Pastoral Fields of Gaia | Foundation's Edge | ch. ~14 |
+| 0103 | Earth, Glowing Gray | Foundation and Earth | Part VII: Earth |
+
 The full list is in [`manifest.json`](manifest.json) (number, file, passage, book, chapter). The background file names carry the passage name, so `omarchy theme bg current` prints it.
 
 ## Install
