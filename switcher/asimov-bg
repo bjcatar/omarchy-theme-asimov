@@ -9,6 +9,7 @@
 #        asimov-bg mode fixed [NUMBER] | mode random | mode story
 #        asimov-bg next | prev | jump NUMBER | random
 #        asimov-bg tick [--force]     what the morning timer runs
+#        asimov-bg now                name the passage on screen in a notification (for a keybind)
 
 set -euo pipefail
 
@@ -44,16 +45,21 @@ numbers() {
 field() { jq -r --arg n "$1" --arg k "$2" '.[] | select(.number == $n) | .[$k]' "$MANIFEST"; }
 norm() { [[ $1 =~ ^[0-9]+$ ]] || die "not a passage number: $1"; printf '%04d' "$((10#$1))"; }
 
-show() {
-  local n=$1 file title body
-  file=$(field "$n" file)
-  [[ -n $file && -f $BG_DIR/$file ]] || die "no background for passage $n"
-  "$BG_SET" "$BG_DIR/$file"
-  put current "$n"
+announce() {
+  local n=$1 title body
   title="Asimov $n: $(field "$n" passage)"
   body="$(field "$n" book), $(field "$n" chapter)"
   echo "$title ($body)"
   if command -v notify-send >/dev/null; then notify-send -a Asimov "$title" "$body" || true; fi
+}
+
+show() {
+  local n=$1 file
+  file=$(field "$n" file)
+  [[ -n $file && -f $BG_DIR/$file ]] || die "no background for passage $n"
+  "$BG_SET" "$BG_DIR/$file"
+  put current "$n"
+  announce "$n"
 }
 
 step() { # step 1|-1: move through story order from the current passage, wrapping
@@ -100,6 +106,11 @@ case $cmd in
   prev) step -1 ;;
   jump) [[ -n ${1:-} ]] || die "usage: jump NUMBER"; show "$(norm "$1")" ;;
   random) pick_random ;;
+  now) # from the live background link, so it is right after "omarchy theme bg next" too
+    link=${ASIMOV_LINK:-$HOME/.local/state/omarchy/current/background}
+    n=$(jq -r --arg f "$(basename -- "$(readlink -f "$link" 2>/dev/null)")" '[.[] | select(.file == $f)][0].number // empty' "$MANIFEST")
+    [[ -n $n ]] || die "the background on screen is not an Asimov passage"
+    announce "$n" ;;
   tick)
     today=$(date +%F)
     case $(get mode) in

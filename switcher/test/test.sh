@@ -52,6 +52,11 @@ ok=1; prev=$(last)
 for _ in 1 2 3 4 5 6 7 8; do "$BIN" tick >/dev/null; [[ $(last) != "$prev" ]] || ok=0; prev=$(last); done
 check "random never repeats the last passage" 1 "$ok"
 
+ln -nsf "$T/bg/0002-b.webp" "$T/link"
+check "now names the passage on screen" "-a Asimov Asimov 0002: Passage B Book One, Ch 2" "$(ASIMOV_LINK=$T/link "$BIN" now >/dev/null; tail -n1 "$T/notify.log")"
+ln -nsf "$T/elsewhere.png" "$T/link"
+check "now fails off-theme" fail "$(ASIMOV_LINK=$T/link "$BIN" now >/dev/null 2>&1 && echo ok || echo fail)"
+
 rm "$T/bg/0003-c.webp"
 "$BIN" mode story >/dev/null; "$BIN" jump 2 >/dev/null; "$BIN" next >/dev/null
 check "story skips passages with no file" 0004-d.webp "$(last)"
@@ -74,4 +79,21 @@ check "default time is 07:00" "OnCalendar=*-*-* 07:00:00" "$(grep OnCalendar "$T
 check "service runs asimov-bg tick" "asimov-bg tick" "$(grep -o 'asimov-bg tick' "$T/cfg/systemd/user/omarchy-asimov-bg.service")"
 "$HERE/../install-timer.sh" --uninstall
 check "uninstall removes units" 0 "$(find "$T/cfg" -name 'omarchy-asimov-bg.*' | wc -l)"
+# caption installer: stub omarchy, temp plugin dir and bindings file
+printf '#!/bin/sh
+echo "$*" >>"%s/omarchy.log"
+' "$T" >"$T/bin/omarchy"; chmod +x "$T/bin/omarchy"
+printf '%s
+' '-- my bindings' >"$T/bindings.lua"
+export ASIMOV_OMARCHY=$T/bin/omarchy ASIMOV_PLUGINS_DIR=$T/plugins ASIMOV_BINDINGS=$T/bindings.lua ASIMOV_STATE_DIR=$T/cstate ASIMOV_THEME_DIR=$HERE/../..
+CAP=$HERE/../../caption/install.sh
+"$CAP" --keybind >/dev/null
+check "caption install links the plugin" "$(readlink -f "$HERE/../../caption")" "$(readlink -f "$T/plugins/asimov.caption")"
+check "caption install validates, then enables" "plugin validate|plugin enable asimov.caption" "$(sed 's#^plugin validate .*#plugin validate#' "$T/omarchy.log" | paste -sd'|')"
+check "caption changes are logged" 3 "$(wc -l <"$T/cstate/install-changes.log")"
+check "caption keybind added once" 1 "$("$CAP" --keybind >/dev/null; grep -c 'SUPER + ALT + I' "$T/bindings.lua")"
+"$CAP" --uninstall >/dev/null
+check "caption uninstall removes link and keybind" "0 0" "$(find "$T/plugins" -name asimov.caption | wc -l) $(grep -c asimov-caption "$T/bindings.lua")"
+check "caption uninstall keeps other bindings" "-- my bindings" "$(head -n1 "$T/bindings.lua")"
+unset ASIMOV_OMARCHY ASIMOV_PLUGINS_DIR ASIMOV_BINDINGS ASIMOV_STATE_DIR ASIMOV_THEME_DIR
 exit $fail
