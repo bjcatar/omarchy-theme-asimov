@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "asimov.caption",
+  "name": "Asimov caption",
+  "version": "0.1.0",
+  "author": "bjcatar",
+  "license": "MIT",
+  "description": "A small dim caption with the name of the Asimov passage on the desktop background. Drawn on the Bottom layer: under windows, click-through, no exclusive zone.",
+  "kinds": [
+    "service"
+  ],
+  "entryPoints": {
+    "service": "Service.qml"
+  }
+}
