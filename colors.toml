@@ -1,0 +1,36 @@
+# Asimov. Pulled from the batch art: amber light and starfield shadow over a deep blue-black desktop.
+mode = "dark"
+
+accent = "#e4b572"
+selection = "#3f2c10"
+muted = "#7e8699"
+
+splash_accent = "#e4b572"
+splash_foreground = "#f7f2e3"
+
+background = "#0c0f16"
+dark_background = "#06080f"
+darker_background = "#020408"
+lighter_background = "#1b1e26"
+
+foreground = "#d7d1bf"
+dark_foreground = "#a49e8d"
+light_foreground = "#e7e1cf"
+bright_foreground = "#f7f2e3"
+
+red = "#f19485"
+yellow = "#cdae54"
+orange = "#e5a061"
+green = "#89c37c"
+cyan = "#3dc8c8"
+blue = "#7eb4f9"
+magenta = "#c59dea"
+brown = "#97724c"
+
+bright_red = "#febbaf"
+bright_yellow = "#ecca6c"
+bright_green = "#a3e196"
+bright_cyan = "#59e6e6"
+bright_blue = "#aed1fe"
+bright_magenta = "#dfbefe"
+

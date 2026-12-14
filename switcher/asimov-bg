@@ -1,0 +1,110 @@
+#!/usr/bin/env bash
+# asimov-bg: background switcher for the Asimov Omarchy theme (Omarchy 4.6.x).
+#
+# Modes:  fixed   one passage stays until you change it
+#         random  a random passage on every tick
+#         story   passages in story order, one step per tick
+#
+# usage: asimov-bg status | list
+#        asimov-bg mode fixed [NUMBER] | mode random | mode story
+#        asimov-bg next | prev | jump NUMBER | random
+#        asimov-bg tick [--force]     what the morning timer runs
+
+set -euo pipefail
+
+SELF=$(readlink -f "${BASH_SOURCE[0]}")
+THEME_DIR=${ASIMOV_THEME_DIR:-$(dirname "$(dirname "$SELF")")}
+BG_DIR=${ASIMOV_BG_DIR:-$THEME_DIR/backgrounds}
+MANIFEST=${ASIMOV_MANIFEST:-$THEME_DIR/manifest.json}
+STATE_DIR=${ASIMOV_STATE_DIR:-${XDG_STATE_HOME:-$HOME/.local/state}/omarchy-asimov}
+BG_SET=${ASIMOV_BG_SET:-omarchy-theme-bg-set}
+STATE=$STATE_DIR/state
+
+die() { echo "asimov-bg: $*" >&2; exit 1; }
+command -v jq >/dev/null || die "jq is required"
+[[ -f $MANIFEST ]] || die "manifest not found: $MANIFEST"
+
+# state keys: mode (fixed|random|story), current (last shown number), advanced (date of the last tick that advanced)
+get() { sed -n "s/^$1=//p" "$STATE" 2>/dev/null | tail -n1 || true; }
+put() {
+  mkdir -p "$STATE_DIR"
+  { grep -v "^$1=" "$STATE" 2>/dev/null || true; echo "$1=$2"; } >"$STATE.tmp"
+  mv "$STATE.tmp" "$STATE"
+}
+
+# Numbers that are in the manifest and have a file on disk, in story order.
+numbers() {
+  jq -r '.[] | "\(.number) \(.file)"' "$MANIFEST" | while read -r n f; do
+    [[ -f $BG_DIR/$f ]] && echo "$n"
+  done | sort
+}
+field() { jq -r --arg n "$1" --arg k "$2" '.[] | select(.number == $n) | .[$k]' "$MANIFEST"; }
+norm() { [[ $1 =~ ^[0-9]+$ ]] || die "not a passage number: $1"; printf '%04d' "$((10#$1))"; }
+
+show() {
+  local n=$1 file title body
+  file=$(field "$n" file)
+  [[ -n $file && -f $BG_DIR/$file ]] || die "no background for passage $n"
+  "$BG_SET" "$BG_DIR/$file"
+  put current "$n"
+  title="Asimov $n: $(field "$n" passage)"
+  body="$(field "$n" book), $(field "$n" chapter)"
+  echo "$title ($body)"
+  if command -v notify-send >/dev/null; then notify-send -a Asimov "$title" "$body" || true; fi
+}
+
+step() { # step 1|-1: move through story order from the current passage, wrapping
+  local dir=$1 cur list count i=-1 j
+  mapfile -t list < <(numbers)
+  count=${#list[@]}
+  ((count > 0)) || die "no backgrounds found in $BG_DIR"
+  cur=$(get current)
+  for j in "${!list[@]}"; do [[ ${list[$j]} == "$cur" ]] && i=$j; done
+  if ((i < 0)); then
+    if ((dir > 0)); then i=$((count - 1)); else i=0; fi
+  fi
+  show "${list[$(((i + dir + count) % count))]}"
+}
+
+pick_random() {
+  local cur list
+  cur=$(get current)
+  mapfile -t list < <(numbers)
+  ((${#list[@]} > 0)) || die "no backgrounds found in $BG_DIR"
+  if ((${#list[@]} > 1)); then
+    mapfile -t list < <(printf '%s\n' "${list[@]}" | grep -vx "$cur")
+  fi
+  show "${list[RANDOM % ${#list[@]}]}"
+}
+
+cmd=${1:-status}
+shift || true
+case $cmd in
+  list)
+    for n in $(numbers); do printf '%s  %s  (%s, %s)\n' "$n" "$(field "$n" passage)" "$(field "$n" book)" "$(field "$n" chapter)"; done ;;
+  status)
+    cur=$(get current)
+    echo "mode: $(get mode)"
+    if [[ -n $cur ]]; then echo "current: $cur $(field "$cur" passage)"; else echo "current: none yet"; fi
+    echo "passages available: $(numbers | wc -l)" ;;
+  mode)
+    case ${1:-} in
+      fixed) [[ -z ${2:-} ]] || show "$(norm "$2")"; put mode fixed; echo "mode: fixed" ;;
+      random | story) put mode "$1"; echo "mode: $1" ;;
+      *) die "mode must be fixed, random or story" ;;
+    esac ;;
+  next) step 1 ;;
+  prev) step -1 ;;
+  jump) [[ -n ${1:-} ]] || die "usage: jump NUMBER"; show "$(norm "$1")" ;;
+  random) pick_random ;;
+  tick)
+    today=$(date +%F)
+    case $(get mode) in
+      fixed) echo "mode fixed: nothing to do" ;;
+      random) pick_random ;;
+      *)
+        if [[ ${1:-} != --force && $(get advanced) == "$today" ]]; then echo "already advanced today"; exit 0; fi
+        step 1; put advanced "$today" ;;
+    esac ;;
+  *) die "unknown command: $cmd" ;;
+esac
