@@ -84,7 +84,7 @@ case $cmd in
     for n in $(numbers); do printf '%s  %s  (%s, %s)\n' "$n" "$(field "$n" passage)" "$(field "$n" book)" "$(field "$n" chapter)"; done ;;
   status)
     cur=$(get current)
-    echo "mode: $(get mode)"
+    m=$(get mode); echo "mode: ${m:-story (default)}"
     if [[ -n $cur ]]; then echo "current: $cur $(field "$cur" passage)"; else echo "current: none yet"; fi
     echo "passages available: $(numbers | wc -l)" ;;
   mode)
