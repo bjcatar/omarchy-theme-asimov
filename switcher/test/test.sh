@@ -96,4 +96,18 @@ check "caption keybind added once" 1 "$("$CAP" --keybind >/dev/null; grep -c 'SU
 check "caption uninstall removes link and keybind" "0 0" "$(find "$T/plugins" -name asimov.caption | wc -l) $(grep -c asimov-caption "$T/bindings.lua")"
 check "caption uninstall keeps other bindings" "-- my bindings" "$(head -n1 "$T/bindings.lua")"
 unset ASIMOV_OMARCHY ASIMOV_PLUGINS_DIR ASIMOV_BINDINGS ASIMOV_STATE_DIR ASIMOV_THEME_DIR
+# update.sh: refresh the picker copy only when theme-asimov is the current theme
+mkdir -p "$T/omstate/current/theme/backgrounds" "$T/upd/backgrounds"
+printf theme-asimov >"$T/omstate/current/theme.name"
+: >"$T/omstate/current/theme/backgrounds/stale.webp"; : >"$T/upd/backgrounds/0007-new.webp"; echo '[]' >"$T/upd/manifest.json"
+UPD=$HERE/../../scripts/update.sh
+export ASIMOV_OMARCHY_STATE=$T/omstate ASIMOV_THEME_DIR=$T/upd
+"$UPD" --refresh-only >/dev/null
+check "refresh copies new backgrounds and drops stale ones" "0007-new.webp" "$(ls "$T/omstate/current/theme/backgrounds")"
+check "refresh copies the manifest" "[]" "$(cat "$T/omstate/current/theme/manifest.json")"
+check "refresh succeeds with nothing stale" "refreshed the picker copy: 1 backgrounds" "$("$UPD" --refresh-only)"
+printf theme-other >"$T/omstate/current/theme.name"; : >"$T/upd/backgrounds/0008-newer.webp"
+"$UPD" --refresh-only >/dev/null
+check "refresh leaves another current theme alone" "0007-new.webp" "$(ls "$T/omstate/current/theme/backgrounds")"
+unset ASIMOV_OMARCHY_STATE ASIMOV_THEME_DIR
 exit $fail
