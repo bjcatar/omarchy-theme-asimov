@@ -1,10 +1,11 @@
 # Asimov
 
+![Preview](preview.webp)
+
 A dark Omarchy theme with original 4K backgrounds that follow the story order of Isaac Asimov's Robot, Empire and Foundation series. Each background is one passage, numbered in story order.
 
 > Original artwork inspired by Isaac Asimov's Robot, Empire and Foundation series; not affiliated
 
-![Preview](preview.png)
 
 ## Batch 1
 
