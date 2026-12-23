@@ -35,11 +35,256 @@
     "chapter": "Liar!"
   },
   {
+    "number": "0006",
+    "file": "0006-sixty-two-identical-robots.webp",
+    "passage": "Sixty-Two Identical Robots",
+    "book": "I, Robot",
+    "chapter": "Little Lost Robot"
+  },
+  {
+    "number": "0007",
+    "file": "0007-the-brains-hyperspace-ship.webp",
+    "passage": "The Brain's Hyperspace Ship",
+    "book": "I, Robot",
+    "chapter": "Escape!"
+  },
+  {
+    "number": "0008",
+    "file": "0008-the-candidate-on-the-platform.webp",
+    "passage": "The Candidate on the Platform",
+    "book": "I, Robot",
+    "chapter": "Evidence"
+  },
+  {
+    "number": "0009",
+    "file": "0009-the-machines-above-the-world-map.webp",
+    "passage": "The Machines Above the World Map",
+    "book": "I, Robot",
+    "chapter": "The Evitable Conflict"
+  },
+  {
+    "number": "0010",
+    "file": "0010-tony-in-the-belmont-kitchen.webp",
+    "passage": "Tony in the Belmont Kitchen",
+    "book": "The Rest of the Robots",
+    "chapter": "Satisfaction Guaranteed"
+  },
+  {
+    "number": "0011",
+    "file": "0011-the-hyperatomic-test-ship.webp",
+    "passage": "The Hyperatomic Test Ship",
+    "book": "The Rest of the Robots",
+    "chapter": "Risk"
+  },
+  {
+    "number": "0012",
+    "file": "0012-lenny-and-the-workbench.webp",
+    "passage": "Lenny and the Workbench",
+    "book": "The Rest of the Robots",
+    "chapter": "Lenny"
+  },
+  {
+    "number": "0013",
+    "file": "0013-the-proofreader-in-court.webp",
+    "passage": "The Proofreader in Court",
+    "book": "The Rest of the Robots",
+    "chapter": "Galley Slave"
+  },
+  {
+    "number": "0014",
+    "file": "0014-andrew-at-the-martin-workbench.webp",
+    "passage": "Andrew at the Martin Workbench",
+    "book": "The Bicentennial Man",
+    "chapter": "The Bicentennial Man, first part"
+  },
+  {
+    "number": "0015",
+    "file": "0015-andrew-in-the-great-library.webp",
+    "passage": "Andrew in the Great Library",
+    "book": "The Bicentennial Man",
+    "chapter": "The Bicentennial Man, middle part"
+  },
+  {
+    "number": "0016",
+    "file": "0016-andrew-before-the-world-legislature.webp",
+    "passage": "Andrew Before the World Legislature",
+    "book": "The Bicentennial Man",
+    "chapter": "The Bicentennial Man, final part"
+  },
+  {
+    "number": "0017",
+    "file": "0017-the-commissioners-office.webp",
+    "passage": "The Commissioner's Office",
+    "book": "The Caves of Steel",
+    "chapter": "ch. ~1"
+  },
+  {
+    "number": "0018",
+    "file": "0018-daneel-at-the-door.webp",
+    "passage": "Daneel at the Door",
+    "book": "The Caves of Steel",
+    "chapter": "ch. ~2"
+  },
+  {
     "number": "0019",
     "file": "0019-the-express-strips-of-new-york.webp",
     "passage": "The Express Strips of New York",
     "book": "The Caves of Steel",
     "chapter": "ch. ~3"
+  },
+  {
+    "number": "0020",
+    "file": "0020-the-community-kitchen-hall.webp",
+    "passage": "The Community Kitchen Hall",
+    "book": "The Caves of Steel",
+    "chapter": "ch. ~4"
+  },
+  {
+    "number": "0021",
+    "file": "0021-the-gate-to-spacetown.webp",
+    "passage": "The Gate to Spacetown",
+    "book": "The Caves of Steel",
+    "chapter": "ch. ~6"
+  },
+  {
+    "number": "0022",
+    "file": "0022-the-robot-shop-showroom.webp",
+    "passage": "The Robot Shop Showroom",
+    "book": "The Caves of Steel",
+    "chapter": "ch. ~10"
+  },
+  {
+    "number": "0023",
+    "file": "0023-baley-under-the-open-sky.webp",
+    "passage": "Baley Under the Open Sky",
+    "book": "The Caves of Steel",
+    "chapter": "ch. ~14"
+  },
+  {
+    "number": "0024",
+    "file": "0024-the-solution-in-the-study.webp",
+    "passage": "The Solution in the Study",
+    "book": "The Caves of Steel",
+    "chapter": "ch. ~17"
+  },
+  {
+    "number": "0025",
+    "file": "0025-the-flight-to-solaria.webp",
+    "passage": "The Flight to Solaria",
+    "book": "The Naked Sun",
+    "chapter": "ch. ~2"
+  },
+  {
+    "number": "0026",
+    "file": "0026-landing-on-the-empty-fields.webp",
+    "passage": "Landing on the Empty Fields",
+    "book": "The Naked Sun",
+    "chapter": "ch. ~3"
+  },
+  {
+    "number": "0027",
+    "file": "0027-the-estate-with-no-neighbors.webp",
+    "passage": "The Estate With No Neighbors",
+    "book": "The Naked Sun",
+    "chapter": "ch. ~5"
+  },
+  {
+    "number": "0028",
+    "file": "0028-viewing-gladia-by-screen.webp",
+    "passage": "Viewing Gladia by Screen",
+    "book": "The Naked Sun",
+    "chapter": "ch. ~7"
+  },
+  {
+    "number": "0029",
+    "file": "0029-the-fields-at-high-noon.webp",
+    "passage": "The Fields at High Noon",
+    "book": "The Naked Sun",
+    "chapter": "ch. ~12"
+  },
+  {
+    "number": "0030",
+    "file": "0030-the-naked-sun-over-the-barns.webp",
+    "passage": "The Naked Sun Over the Barns",
+    "book": "The Naked Sun",
+    "chapter": "ch. ~15"
+  },
+  {
+    "number": "0031",
+    "file": "0031-the-spaceport-on-aurora.webp",
+    "passage": "The Spaceport on Aurora",
+    "book": "The Robots of Dawn",
+    "chapter": "ch. ~2"
+  },
+  {
+    "number": "0032",
+    "file": "0032-fastolfes-garden-house.webp",
+    "passage": "Fastolfe's Garden House",
+    "book": "The Robots of Dawn",
+    "chapter": "ch. ~4"
+  },
+  {
+    "number": "0033",
+    "file": "0033-gladias-table-at-dawn.webp",
+    "passage": "Gladia's Table at Dawn",
+    "book": "The Robots of Dawn",
+    "chapter": "ch. ~6"
+  },
+  {
+    "number": "0034",
+    "file": "0034-the-fallen-robots-workroom.webp",
+    "passage": "The Fallen Robot's Workroom",
+    "book": "The Robots of Dawn",
+    "chapter": "ch. ~9"
+  },
+  {
+    "number": "0035",
+    "file": "0035-the-institute-for-robotics.webp",
+    "passage": "The Institute for Robotics",
+    "book": "The Robots of Dawn",
+    "chapter": "ch. ~12"
+  },
+  {
+    "number": "0036",
+    "file": "0036-giskard-among-the-pines.webp",
+    "passage": "Giskard Among the Pines",
+    "book": "The Robots of Dawn",
+    "chapter": "ch. ~16"
+  },
+  {
+    "number": "0037",
+    "file": "0037-the-quiet-dawn-over-aurora.webp",
+    "passage": "The Quiet Dawn Over Aurora",
+    "book": "The Robots of Dawn",
+    "chapter": "ch. ~20"
+  },
+  {
+    "number": "0038",
+    "file": "0038-gladia-at-her-window.webp",
+    "passage": "Gladia at Her Window",
+    "book": "Robots and Empire",
+    "chapter": "ch. ~1"
+  },
+  {
+    "number": "0039",
+    "file": "0039-the-settlers-ship-over-baleyworld.webp",
+    "passage": "The Settlers' Ship Over Baleyworld",
+    "book": "Robots and Empire",
+    "chapter": "ch. ~6"
+  },
+  {
+    "number": "0040",
+    "file": "0040-the-abandoned-estates-of-solaria.webp",
+    "passage": "The Abandoned Estates of Solaria",
+    "book": "Robots and Empire",
+    "chapter": "ch. ~10"
+  },
+  {
+    "number": "0041",
+    "file": "0041-the-radioactive-plot-against-earth.webp",
+    "passage": "The Radioactive Plot Against Earth",
+    "book": "Robots and Empire",
+    "chapter": "ch. ~13"
   },
   {
     "number": "0042",
@@ -49,11 +294,123 @@
     "chapter": "ch. ~17"
   },
   {
+    "number": "0043",
+    "file": "0043-a-name-on-the-lintel-of-the-future.webp",
+    "passage": "A Name on the Lintel of the Future",
+    "book": "Robots and Empire",
+    "chapter": "ch. ~18"
+  },
+  {
+    "number": "0044",
+    "file": "0044-the-rebels-rooftop-on-earth.webp",
+    "passage": "The Rebel's Rooftop on Earth",
+    "book": "The Stars, Like Dust",
+    "chapter": "ch. ~3"
+  },
+  {
+    "number": "0045",
+    "file": "0045-a-palace-of-the-tyranni.webp",
+    "passage": "A Palace of the Tyranni",
+    "book": "The Stars, Like Dust",
+    "chapter": "ch. ~9"
+  },
+  {
+    "number": "0046",
+    "file": "0046-the-hidden-world-of-rhodia.webp",
+    "passage": "The Hidden World of Rhodia",
+    "book": "The Stars, Like Dust",
+    "chapter": "ch. ~15"
+  },
+  {
+    "number": "0047",
+    "file": "0047-the-rebel-base-in-the-dust.webp",
+    "passage": "The Rebel Base in the Dust",
+    "book": "The Stars, Like Dust",
+    "chapter": "ch. ~19"
+  },
+  {
+    "number": "0048",
+    "file": "0048-the-fields-of-florina.webp",
+    "passage": "The Fields of Florina",
+    "book": "The Currents of Space",
+    "chapter": "ch. ~2"
+  },
+  {
+    "number": "0049",
+    "file": "0049-the-squires-great-hall.webp",
+    "passage": "The Squires' Great Hall",
+    "book": "The Currents of Space",
+    "chapter": "ch. ~7"
+  },
+  {
+    "number": "0050",
+    "file": "0050-the-hidden-source-of-the-kyrt.webp",
+    "passage": "The Hidden Source of the Kyrt",
+    "book": "The Currents of Space",
+    "chapter": "ch. ~14"
+  },
+  {
+    "number": "0051",
+    "file": "0051-the-trader-and-the-library-stacks.webp",
+    "passage": "The Trader and the Library Stacks",
+    "book": "The Currents of Space",
+    "chapter": "ch. ~18"
+  },
+  {
+    "number": "0052",
+    "file": "0052-the-tailor-at-the-chicago-door.webp",
+    "passage": "The Tailor at the Chicago Door",
+    "book": "Pebble in the Sky",
+    "chapter": "ch. ~1"
+  },
+  {
+    "number": "0053",
+    "file": "0053-the-institute-of-nuclear-research.webp",
+    "passage": "The Institute of Nuclear Research",
+    "book": "Pebble in the Sky",
+    "chapter": "ch. ~5"
+  },
+  {
+    "number": "0054",
+    "file": "0054-the-rocky-fields-of-ancient-earth.webp",
+    "passage": "The Rocky Fields of Ancient Earth",
+    "book": "Pebble in the Sky",
+    "chapter": "ch. ~9"
+  },
+  {
+    "number": "0055",
+    "file": "0055-trantors-upper-corridors.webp",
+    "passage": "Trantor's Upper Corridors",
+    "book": "Pebble in the Sky",
+    "chapter": "ch. ~14"
+  },
+  {
+    "number": "0056",
+    "file": "0056-the-convention-hall-on-trantor.webp",
+    "passage": "The Convention Hall on Trantor",
+    "book": "Prelude to Foundation",
+    "chapter": "ch. ~1"
+  },
+  {
     "number": "0057",
     "file": "0057-streeling-at-night.webp",
     "passage": "Streeling at Night",
     "book": "Prelude to Foundation",
     "chapter": "ch. ~3"
+  },
+  {
+    "number": "0058",
+    "file": "0058-the-sunmasters-sector.webp",
+    "passage": "The Sunmaster's Sector",
+    "book": "Prelude to Foundation",
+    "chapter": "ch. ~6"
+  },
+  {
+    "number": "0059",
+    "file": "0059-dahls-kitchen-tunnel.webp",
+    "passage": "Dahl's Kitchen Tunnel",
+    "book": "Prelude to Foundation",
+    "chapter": "ch. ~9"
   },
   {
     "number": "0060",
@@ -70,9 +427,44 @@
     "chapter": "ch. ~18"
   },
   {
+    "number": "0062",
+    "file": "0062-seldon-on-the-eve-of-prophecy.webp",
+    "passage": "Seldon on the Eve of Prophecy",
+    "book": "Forward the Foundation",
+    "chapter": "Part 1"
+  },
+  {
+    "number": "0063",
+    "file": "0063-trantor-at-the-decades-end.webp",
+    "passage": "Trantor at the Decade's End",
+    "book": "Forward the Foundation",
+    "chapter": "Part 2"
+  },
+  {
+    "number": "0064",
+    "file": "0064-the-library-of-the-psychohistorians.webp",
+    "passage": "The Library of the Psychohistorians",
+    "book": "Forward the Foundation",
+    "chapter": "Part 3"
+  },
+  {
+    "number": "0065",
+    "file": "0065-wanda-and-the-second-foundation-seed.webp",
+    "passage": "Wanda and the Second Foundation Seed",
+    "book": "Forward the Foundation",
+    "chapter": "Part 5"
+  },
+  {
     "number": "0066",
     "file": "0066-gaal-dornick-lands-on-trantor.webp",
     "passage": "Gaal Dornick Lands on Trantor",
+    "book": "Foundation",
+    "chapter": "Part I: The Psychohistorians"
+  },
+  {
+    "number": "0067",
+    "file": "0067-the-trial-of-hari-seldon.webp",
+    "passage": "The Trial of Hari Seldon",
     "book": "Foundation",
     "chapter": "Part I: The Psychohistorians"
   },
@@ -91,11 +483,53 @@
     "chapter": "Part II: The Encyclopedists"
   },
   {
+    "number": "0070",
+    "file": "0070-hardin-and-the-four-kingdoms.webp",
+    "passage": "Hardin and the Four Kingdoms",
+    "book": "Foundation",
+    "chapter": "Part II: The Encyclopedists"
+  },
+  {
+    "number": "0071",
+    "file": "0071-the-mayors-terminus-city-hall.webp",
+    "passage": "The Mayor's Terminus City Hall",
+    "book": "Foundation",
+    "chapter": "Part III: The Mayors"
+  },
+  {
+    "number": "0072",
+    "file": "0072-the-anacreon-palace-banquet.webp",
+    "passage": "The Anacreon Palace Banquet",
+    "book": "Foundation",
+    "chapter": "Part III: The Mayors"
+  },
+  {
+    "number": "0073",
+    "file": "0073-the-temple-of-the-atomic-priests.webp",
+    "passage": "The Temple of the Atomic Priests",
+    "book": "Foundation",
+    "chapter": "Part III: The Mayors"
+  },
+  {
     "number": "0074",
     "file": "0074-mallows-trading-ship-over-korell.webp",
     "passage": "Mallow's Trading Ship Over Korell",
     "book": "Foundation",
     "chapter": "Part IV: The Traders"
+  },
+  {
+    "number": "0075",
+    "file": "0075-the-merchant-princes-dinner.webp",
+    "passage": "The Merchant Prince's Dinner",
+    "book": "Foundation",
+    "chapter": "Part V: The Merchant Princes"
+  },
+  {
+    "number": "0076",
+    "file": "0076-the-third-crisis-in-the-vault.webp",
+    "passage": "The Third Crisis in the Vault",
+    "book": "Foundation",
+    "chapter": "Part V: The Merchant Princes"
   },
   {
     "number": "0077",
@@ -105,6 +539,27 @@
     "chapter": "Part I: The General"
   },
   {
+    "number": "0078",
+    "file": "0078-the-siwennan-court-in-revolt.webp",
+    "passage": "The Siwennan Court in Revolt",
+    "book": "Foundation and Empire",
+    "chapter": "Part I: The General"
+  },
+  {
+    "number": "0079",
+    "file": "0079-the-fall-of-the-imperial-fleet.webp",
+    "passage": "The Fall of the Imperial Fleet",
+    "book": "Foundation and Empire",
+    "chapter": "Part I: The General"
+  },
+  {
+    "number": "0080",
+    "file": "0080-the-mules-clown-at-haven.webp",
+    "passage": "The Mule's Clown at Haven",
+    "book": "Foundation and Empire",
+    "chapter": "Part II: The Mule"
+  },
+  {
     "number": "0081",
     "file": "0081-kalgans-cold-palace.webp",
     "passage": "Kalgan's Cold Palace",
@@ -112,11 +567,81 @@
     "chapter": "Part II: The Mule"
   },
   {
+    "number": "0082",
+    "file": "0082-neotrantors-faded-throne.webp",
+    "passage": "Neotrantor's Faded Throne",
+    "book": "Foundation and Empire",
+    "chapter": "Part II: The Mule"
+  },
+  {
+    "number": "0083",
+    "file": "0083-the-mules-fleet-at-the-gates.webp",
+    "passage": "The Mule's Fleet at the Gates",
+    "book": "Foundation and Empire",
+    "chapter": "Part II: The Mule"
+  },
+  {
+    "number": "0084",
+    "file": "0084-the-mules-search-on-kalgan.webp",
+    "passage": "The Mule's Search on Kalgan",
+    "book": "Second Foundation",
+    "chapter": "Part I: Search by the Mule"
+  },
+  {
+    "number": "0085",
+    "file": "0085-bail-channis-over-the-lens.webp",
+    "passage": "Bail Channis Over the Lens",
+    "book": "Second Foundation",
+    "chapter": "Part I: Search by the Mule"
+  },
+  {
+    "number": "0086",
+    "file": "0086-the-mule-at-rossem.webp",
+    "passage": "The Mule at Rossem",
+    "book": "Second Foundation",
+    "chapter": "Part I: Search by the Mule"
+  },
+  {
+    "number": "0087",
+    "file": "0087-arkadys-terminus-kitchen.webp",
+    "passage": "Arkady's Terminus Kitchen",
+    "book": "Second Foundation",
+    "chapter": "Part II: Search by the Foundation"
+  },
+  {
+    "number": "0088",
+    "file": "0088-the-student-hall-on-trantor.webp",
+    "passage": "The Student Hall on Trantor",
+    "book": "Second Foundation",
+    "chapter": "Part II: Search by the Foundation"
+  },
+  {
     "number": "0089",
     "file": "0089-the-radiant-of-the-second-foundation.webp",
     "passage": "The Radiant of the Second Foundation",
     "book": "Second Foundation",
     "chapter": "Part II: Search by the Foundation"
+  },
+  {
+    "number": "0090",
+    "file": "0090-trevize-on-terminuss-beach.webp",
+    "passage": "Trevize on Terminus's Beach",
+    "book": "Foundation's Edge",
+    "chapter": "ch. ~1"
+  },
+  {
+    "number": "0091",
+    "file": "0091-the-foundation-council-chamber.webp",
+    "passage": "The Foundation Council Chamber",
+    "book": "Foundation's Edge",
+    "chapter": "ch. ~4"
+  },
+  {
+    "number": "0092",
+    "file": "0092-pelorats-library-on-terminus.webp",
+    "passage": "Pelorat's Library on Terminus",
+    "book": "Foundation's Edge",
+    "chapter": "ch. ~7"
   },
   {
     "number": "0093",
@@ -133,10 +658,80 @@
     "chapter": "ch. ~14"
   },
   {
+    "number": "0095",
+    "file": "0095-bliss-among-the-trees.webp",
+    "passage": "Bliss Among the Trees",
+    "book": "Foundation's Edge",
+    "chapter": "ch. ~15"
+  },
+  {
+    "number": "0096",
+    "file": "0096-trantors-ruined-library-hall.webp",
+    "passage": "Trantor's Ruined Library Hall",
+    "book": "Foundation's Edge",
+    "chapter": "ch. ~18"
+  },
+  {
+    "number": "0097",
+    "file": "0097-the-choice-made-in-the-starlight.webp",
+    "passage": "The Choice Made in the Starlight",
+    "book": "Foundation's Edge",
+    "chapter": "ch. ~21"
+  },
+  {
+    "number": "0098",
+    "file": "0098-comporellons-planet-of-memory.webp",
+    "passage": "Comporellon's Planet of Memory",
+    "book": "Foundation and Earth",
+    "chapter": "Part II: Comporellon"
+  },
+  {
+    "number": "0099",
+    "file": "0099-aurora-silent-and-overgrown.webp",
+    "passage": "Aurora, Silent and Overgrown",
+    "book": "Foundation and Earth",
+    "chapter": "Part III: Aurora"
+  },
+  {
+    "number": "0100",
+    "file": "0100-solarias-last-estate.webp",
+    "passage": "Solaria's Last Estate",
+    "book": "Foundation and Earth",
+    "chapter": "Part IV: Solaria"
+  },
+  {
+    "number": "0101",
+    "file": "0101-melpomenia-the-dead-planet.webp",
+    "passage": "Melpomenia, the Dead Planet",
+    "book": "Foundation and Earth",
+    "chapter": "Part V: Melpomenia"
+  },
+  {
+    "number": "0102",
+    "file": "0102-alphas-quiet-crater.webp",
+    "passage": "Alpha's Quiet Crater",
+    "book": "Foundation and Earth",
+    "chapter": "Part VI: Alpha"
+  },
+  {
     "number": "0103",
     "file": "0103-earth-glowing-gray.webp",
     "passage": "Earth, Glowing Gray",
     "book": "Foundation and Earth",
     "chapter": "Part VII: Earth"
+  },
+  {
+    "number": "0104",
+    "file": "0104-the-moon-base-meeting.webp",
+    "passage": "The Moon-Base Meeting",
+    "book": "Foundation and Earth",
+    "chapter": "Part VIII: Earth's Moon"
+  },
+  {
+    "number": "0105",
+    "file": "0105-daneel-at-the-far-edge-of-time.webp",
+    "passage": "Daneel at the Far Edge of Time",
+    "book": "Foundation and Earth",
+    "chapter": "final chapters"
   }
 ]
