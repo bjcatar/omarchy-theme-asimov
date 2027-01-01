@@ -1,0 +1,76 @@
+# Asimov supertheme for Omarchy 4.7+. Omarchy 4.6 still reads colors.toml and ignores this file.
+# When a theme has theme.toml, Omarchy 4.7 unpacks the palette from [colors] and leaves the
+# colors.toml beside it unused, so both palettes are kept in step.
+
+[theme]
+name = "Asimov"
+author = "Guillermo Hernandez (bjcatar)"
+description = "Amber light and starfield shadow over a deep blue-black desktop, with 105 story-order backgrounds from Isaac Asimov's Robot, Empire and Foundation series."
+mode = "dark"
+
+[colors]
+accent = "#e4b572"
+selection = "#3f2c10"
+muted = "#7e8699"
+
+splash_accent = "#e4b572"
+splash_foreground = "#f7f2e3"
+
+background = "#0c0f16"
+dark_background = "#06080f"
+darker_background = "#020408"
+lighter_background = "#1b1e26"
+
+foreground = "#d7d1bf"
+dark_foreground = "#a49e8d"
+light_foreground = "#e7e1cf"
+bright_foreground = "#f7f2e3"
+
+red = "#f19485"
+yellow = "#cdae54"
+orange = "#e5a061"
+green = "#89c37c"
+cyan = "#3dc8c8"
+blue = "#7eb4f9"
+magenta = "#c59dea"
+brown = "#97724c"
+
+bright_red = "#febbaf"
+bright_yellow = "#ecca6c"
+bright_green = "#a3e196"
+bright_cyan = "#59e6e6"
+bright_blue = "#aed1fe"
+bright_magenta = "#dfbefe"
+
+[keyboard]
+color = "#e4b572"
+
+[browser]
+color = "#0c0f16"
+
+[bar]
+position = "top"
+background = "none"
+left = ["omarchy.menu", "omarchy.workspaces"]
+center_begin = ["omarchy.indicators"]
+center = [{ id = "omarchy.clock", format = "dddd HH:mm", format_alt = "d MMMM yyyy" }]
+center_end = ["omarchy.elsewhen", "omarchy.weather", "omarchy.system-update"]
+right = [
+  "omarchy.tray",
+  "omarchy.camera",
+  "omarchy.keyboard-layout",
+  "omarchy.agents",
+  "omarchy.bluetooth",
+  "omarchy.audio",
+  "omarchy.network",
+  "omarchy.monitor",
+  "omarchy.power",
+]
+
+[lock]
+layout = "clock"
+blur = true
+
+[branding]
+about = "branding/mark.svg"
+screensaver = "branding/mark.svg"
