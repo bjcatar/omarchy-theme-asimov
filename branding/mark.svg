@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Original Asimov theme mark: a vault ring, a radiant, and a thin orbit. No lettering. -->
+  <g fill="none" stroke="#e4b572" stroke-linecap="round">
+    <circle cx="128" cy="128" r="108" stroke-width="10"/>
+    <circle cx="128" cy="128" r="78" stroke-width="6"/>
+    <ellipse cx="128" cy="128" rx="118" ry="46" stroke-width="5" transform="rotate(-28 128 128)"/>
+  </g>
+  <g fill="#e4b572">
+    <circle cx="128" cy="128" r="16"/>
+    <polygon points="128,46 136,112 128,128 120,112"/>
+    <polygon points="128,210 136,144 128,128 120,144"/>
+    <polygon points="46,128 112,120 128,128 112,136"/>
+    <polygon points="210,128 144,120 128,128 144,136"/>
+    <polygon points="70,70 118,114 128,128 114,118"/>
+    <polygon points="186,186 138,142 128,128 142,138"/>
+    <polygon points="186,70 142,118 128,128 138,114"/>
+    <polygon points="70,186 114,138 128,128 118,142"/>
+  </g>
+</svg>

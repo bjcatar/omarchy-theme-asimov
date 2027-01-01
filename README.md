@@ -38,6 +38,34 @@ Both install it as the theme `theme-asimov`.
 
 A marketplace install copies the palette, the backgrounds, the previews, the licence and this README. It does not copy the switcher, the morning timer, the caption, or `manifest.json`.
 
+## Supertheme (Omarchy 4.7+)
+
+Omarchy 4.7 reads [`theme.toml`](theme.toml) for the whole look. Omarchy 4.6 ignores that file and keeps using [`colors.toml`](colors.toml), the backgrounds, and the other files it already knows. The 4.6 palette is unchanged.
+
+On 4.7 the theme sets:
+
+- the same dark palette as `colors.toml`
+- a bar with the clock in the centre
+- a lock screen with a large clock and date over a blurred wallpaper
+- About and the screensaver from an original radiant mark in [`branding/mark.svg`](branding/mark.svg)
+- unlock and shutdown pictures cut from backgrounds already in this repo
+
+![Branding mark used for About and the screensaver](preview/mark.png)
+
+![Lock screen preview: clock layout over a blurred wallpaper](preview/lock.webp)
+
+The lock image is a still preview of the clock layout. Omarchy draws the live clock, date and password field.
+
+![Unlock splash: Earth, Glowing Gray](preview/unlock.webp)
+
+Unlock: *Earth, Glowing Gray*, *Foundation and Earth*, Part VII: Earth. Full size: [`splash/unlock.png`](splash/unlock.png) (3840x2160).
+
+![Shutdown splash: The Third Crisis in the Vault](preview/shutdown.webp)
+
+Shutdown: *The Third Crisis in the Vault*, *Foundation*, Part V: The Merchant Princes. Full size: [`splash/shutdown.png`](splash/shutdown.png) (3840x2160).
+
+The splash captions use only the passage name, book and chapter. There is no intro video.
+
 ## Daily switcher and timer
 
 The switcher (`switcher/asimov-bg`) has three modes:
